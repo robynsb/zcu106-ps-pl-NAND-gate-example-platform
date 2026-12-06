@@ -1,0 +1,54 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Clocking and Reset View_ScaleFactor":"0.767472",
+   "Clocking and Reset View_TopLeft":"-156,-142",
+   "Color Coded_ScaleFactor":"0.694855",
+   "Color Coded_TopLeft":"-155,-94",
+   "Default View_Layers":"/zynq_ultra_ps_e_0_pl_clk0:true|/zynq_ultra_ps_e_0_pl_resetn0:true|/rst_ps8_0_99M_peripheral_aresetn:true|",
+   "Default View_ScaleFactor":"0.724861",
+   "Default View_TopLeft":"-156,-95",
+   "Display-IntfAXI4Lite":"true",
+   "Display-IntfTypeAXIMM":"true",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ScaleFactor":"0.733001",
+   "Grouping and No Loops_TopLeft":"-108,-74",
+   "Interfaces View_Layers":"/zynq_ultra_ps_e_0_pl_clk0:false|/zynq_ultra_ps_e_0_pl_resetn0:false|/rst_ps8_0_99M_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"0.991561",
+   "Interfaces View_TopLeft":"10,-126",
+   "No Loops_ScaleFactor":"0.71169",
+   "No Loops_TopLeft":"-156,-74",
+   "Reduced Jogs_Layers":"/zynq_ultra_ps_e_0_pl_clk0:true|/zynq_ultra_ps_e_0_pl_resetn0:true|/rst_ps8_0_99M_peripheral_aresetn:true|",
+   "Reduced Jogs_ScaleFactor":"0.686733",
+   "Reduced Jogs_TopLeft":"-156,-87",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_GPIO_DIP_SW0 -pg 1 -lvl 0 -x 0 -y 150 -defaultsOSRD
+preplace port port-id_GPIO_DIP_SW1 -pg 1 -lvl 0 -x 0 -y 170 -defaultsOSRD
+preplace portBus GPIO_LED_0_LS -pg 1 -lvl 4 -x 1270 -y 350 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 1 -x 340 -y 310 -defaultsOSRD
+preplace inst NAND_wrapper_0 -pg 1 -lvl 1 -x 340 -y 160 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 1110 -y 80 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 21 20} -defaultsOSRD
+preplace inst axi_gpio_1 -pg 1 -lvl 3 -x 1110 -y 340 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 810 -y 310 -defaultsOSRD
+preplace inst rst_ps8_0_99M -pg 1 -lvl 1 -x 340 -y 510 -defaultsOSRD
+preplace netloc A_0_1 1 0 1 NJ 150
+preplace netloc B_0_1 1 0 1 NJ 170
+preplace netloc NAND_wrapper_0_O 1 1 3 NJ 160 NJ 160 1250
+preplace netloc axi_gpio_1_gpio_io_o 1 3 1 N 350
+preplace netloc rst_ps8_0_99M_peripheral_aresetn 1 1 2 670 230 970
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 3 30 90 660 100 960
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 2 20 80 650
+preplace netloc axi_smc_M00_AXI 1 2 1 950 60n
+preplace netloc axi_smc_M01_AXI 1 2 1 N 320
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 1 1 N 290
+levelinfo -pg 1 0 340 810 1110 1270
+pagesize -pg 1 -db -bbox -sgen -160 0 1510 1370
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_zynq_ultra_ps_e_cnt":"2"
+}
